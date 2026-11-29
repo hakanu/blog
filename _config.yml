@@ -32,6 +32,9 @@ linkedin_username: hakanu
 google_analytics: "UA-17776097-1"
 disqus:
   shortname: hakanu
+pingbox:
+  site_key: pk_live_hakanu_net_blog
+  script_url: "https://comments.hakanu.net/widget.js"
 
 # Build settings
 markdown: kramdown

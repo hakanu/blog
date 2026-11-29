@@ -93,3 +93,12 @@ Older weekend experiments that had their run:
   <li>Datanews.io — Hacker News for data scientists</li>
   <li>Psikiyatri Toplantıları &amp; Psikoegitim.net — Event timetables</li>
 </ul>
+
+## Get in Touch
+
+Have a question, project idea, or just want to say hi? Drop a message below:
+
+<div style="margin-top:1rem;">
+  <div data-pingbox="contact" data-site="{{ site.pingbox.site_key }}" data-theme="auto" data-title="Contact Hakan" data-subtitle="Send a note — replies go straight to your email."></div>
+  <script async src="{{ site.pingbox.script_url | default: 'https://comments.hakanu.net/widget.js' }}"></script>
+</div>

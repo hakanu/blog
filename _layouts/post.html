@@ -33,6 +33,13 @@ layout: default
     <a href="{{ "/" | relative_url }}" class="back-link">&larr; All posts</a>
   </nav>
 
+  {%- if site.pingbox.site_key -%}
+  <section class="post-comments" aria-label="PingBox Comments" style="margin-top:2rem;">
+    <div data-pingbox="comments" data-site="{{ site.pingbox.site_key }}" data-page-id="{{ page.url }}" data-theme="auto" data-title="Comments"></div>
+    <script async src="{{ site.pingbox.script_url | default: 'https://comments.hakanu.net/widget.js' }}"></script>
+  </section>
+  {%- endif -%}
+
   {%- if site.disqus.shortname -%}
   <section class="post-comments" aria-label="Comments">
     {%- include disqus_comments.html -%}
