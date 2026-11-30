@@ -44,8 +44,8 @@ layout: default
 
   {%- if site.pingbox.site_key -%}
   <div id="contact" style="margin-top: 3rem;">
-    <div data-pingbox="contact" data-site="{{ site.pingbox.site_key }}" data-theme="auto" data-title="Contact Hakan" data-subtitle="Have a question, project idea, or just want to say hi? Drop a note below."></div>
-    <script async src="{{ site.pingbox.script_url | default: 'https://comments.hakanu.net/widget.js' }}"></script>
+    <div data-replyhut="contact" data-site="{{ site.pingbox.site_key }}" data-theme="auto" data-title="Contact Hakan" data-subtitle="Have a question, project idea, or just want to say hi? Drop a note below."></div>
+    <script async src="{{ site.pingbox.script_url | default: 'https://replyhut.com/widget.js' }}"></script>
   </div>
   {%- endif -%}
 </section>
